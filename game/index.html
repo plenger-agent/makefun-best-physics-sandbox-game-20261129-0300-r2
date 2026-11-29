@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Toppleworks Yard — a physics sandbox</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="brand">
+    <span class="brand-mark">🏗️</span>
+    <span class="brand-name">TOPPLEWORKS <em>YARD</em></span>
+    <span class="brand-tag">build it tall · knock it down</span>
+  </div>
+  <nav class="row" id="tools" aria-label="Tools"></nav>
+  <div class="row split">
+    <nav class="row" id="builds" aria-label="One-click builds"></nav>
+    <div class="row system">
+      <button id="btn-pause" type="button">⏸ Pause</button>
+      <button id="btn-slow" type="button">🐌 Slow-mo</button>
+      <button id="btn-sound" type="button">🔊 Sound on</button>
+      <button id="btn-clear" type="button">🧹 Clear parts</button>
+    </div>
+  </div>
+  <div class="row split">
+    <nav class="row" id="challenges" aria-label="Challenges"></nav>
+    <div id="hud" class="hud"></div>
+  </div>
+  <div id="challenge-bar" class="challenge-bar" style="display:none">
+    <span id="challenge-name"></span>
+    <span id="challenge-brief"></span>
+    <button id="challenge-action" type="button" style="display:none"></button>
+  </div>
+</header>
+<main class="stage">
+  <canvas id="yard"></canvas>
+  <div id="banner" class="banner" style="display:none">
+    <div class="banner-card">
+      <div id="banner-title" class="banner-title">Challenge complete!</div>
+      <div id="banner-stars" class="banner-stars">★★★</div>
+      <div id="banner-text" class="banner-text"></div>
+      <div class="banner-buttons">
+        <button id="banner-again" type="button">↻ Play it again</button>
+        <button id="banner-free" type="button">🏖️ Free play</button>
+      </div>
+    </div>
+  </div>
+</main>
+<footer class="statusbar">
+  <span id="status">Loading the yard…</span>
+  <span class="keys">Keys: 1–0 tools · wheel rotate · F rockets · X bombs · C clear · Space pause</span>
+</footer>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
